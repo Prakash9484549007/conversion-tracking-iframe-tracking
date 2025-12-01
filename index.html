@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Website Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f3;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            background: white;
+            max-width: 800px;
+            width: 100%;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 { text-align: center; color: #333; }
+        p { text-align: center; color: #666; margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome to [Client Name] Website</h1>
+        <p>Please fill out the application form below to apply.</p>
+
+        <iframe 
+            src="https://conversion-tracking-gamma.vercel.app/wp-form-embed.html" 
+            width="100%" 
+            height="850px" 
+            style="border: none; overflow: hidden;"
+            title="Application Form">
+        </iframe>
+        </div>
+
+</body>
+</html>
